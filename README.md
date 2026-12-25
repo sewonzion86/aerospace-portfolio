@@ -2,7 +2,9 @@
 
 [![tests](https://github.com/sewonzion86/aerospace-portfolio/actions/workflows/tests.yml/badge.svg)](https://github.com/sewonzion86/aerospace-portfolio/actions/workflows/tests.yml)
 
-Propulsion, high-speed flow and flight dynamics. I am Sewon Zion S, a third-year aeronautical engineering student in Coimbatore, India. Each folder has a short page, the code with its tests, and the full report.
+Propulsion, high-speed flow and flight dynamics. I am Sewon Zion S, a third-year aeronautical engineering student in Coimbatore, India. Each folder has a short page and the full report. All of them except the S-duct also have code with tests.
+
+If you only open one, open the [compressor test rig](compressor-rig). It goes from the first calculation through flow and stress analysis to firmware and a test plan.
 
 <table>
 <tr>
@@ -43,7 +45,7 @@ Thrust, blade stress, creep life and wall stress in one small module with twelve
 <td valign="top">
 <a href="https://github.com/sewonzion86/Titan-GNC-TVC"><img src="https://raw.githubusercontent.com/sewonzion86/Titan-GNC-TVC/main/figures/landing.gif" alt="Lander touching down on Titan with one engine out" width="100%"></a>
 <h3>In their own repositories</h3>
-<a href="https://github.com/sewonzion86/Titan-GNC-TVC"><b>Titan lander</b></a>: guidance and thrust-vector control for a powered landing, also with one engine out.<br>
+<a href="https://github.com/sewonzion86/Titan-GNC-TVC"><b>Titan lander</b></a>: guidance and thrust-vector control for a powered landing. It met all nine requirements in 200 random landings, and in 100 more with an engine failure.<br>
 <a href="https://github.com/sewonzion86/Mini-Rocket-TVC-Recovery"><b>Mini rocket</b></a>: a model rocket that steers by swivelling its motor and lands under a parachute.
 </td>
 </tr>
