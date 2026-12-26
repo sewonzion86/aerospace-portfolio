@@ -38,7 +38,6 @@ If you only open one, open the [compressor test rig](https://github.com/sewonzio
 <tr>
 <td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/cad-models"><img src="images/cad-models.jpg" alt="CAD models" width="100%"><br><b>CAD models</b></a></td>
 <td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/candle-flame-experiment"><img src="images/candle-flame-experiment.jpg" alt="Candle experiment" width="100%"><br><b>Candle experiment</b></a></td>
-<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/ml-signal-studies"><img src="images/ml-signal-studies.jpg" alt="When do signal detectors fail?" width="100%"><br><b>When do signal detectors fail?</b></a></td>
 </tr>
 </table>
 
@@ -74,14 +73,13 @@ If you only open one, open the [compressor test rig](https://github.com/sewonzio
 | [Attitude lab](https://github.com/sewonzion86/spacecraft-attitude-lab) | Two controllers and a navigation filter, each checked against an exact solution. | Python |
 | [AeroTrim pod](https://github.com/sewonzion86/aerotrim-pod) | Small vanes that steer a satellite with the last traces of air. The physics corrected my first model by a factor of 13. | CAD, MATLAB, Python |
 
-## Structures, CAD, experiments and signals
+## Structures, CAD and experiments
 
 | Project | What it shows | Made with |
 |---|---|---|
 | [Motorcycle frame](https://github.com/sewonzion86/motorcycle-frame) | A steel trellis frame with its own finite-element program, checked against CalculiX. The welds decide the load, not the tubes. | Python, CalculiX, SolidWorks |
 | [CAD models](https://github.com/sewonzion86/cad-models) | Pump, valves, quadcopter, gearbox, rocket engine, turbofan, hopper and radiator, with STEP files and 3D views. | Scripted CAD, CATIA, SolidWorks |
 | [Candle experiment](https://github.com/sewonzion86/candle-flame-experiment) | Does a candle flicker at a fixed rate? A small experiment with my own recordings, and an honest no. | Arduino, Python |
-| [When do signal detectors fail?](https://github.com/sewonzion86/ml-signal-studies) | Two studies of detectors that score well for the wrong reason. | Machine learning, Python |
 
 ## How far to trust these results
 
