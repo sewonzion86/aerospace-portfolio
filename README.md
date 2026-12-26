@@ -2,6 +2,8 @@
 
 I am Sewon Zion S, a third-year aeronautical engineering student in Coimbatore, India. I work on propulsion, high-speed flow and flight control. Every project here has its own repository, with the code, the setup files or the CAD, and an honest section on its limits.
 
+**[Play with six of these projects in the browser](https://sewonzion86.github.io/)**
+
 If you only open one, open the [compressor test rig](https://github.com/sewonzion86/compressor-test-rig). It goes from the first calculation through flow and stress analysis to firmware and a test plan.
 
 <table>
