@@ -6,33 +6,39 @@ If you only open one, open the [compressor test rig](https://github.com/sewonzio
 
 <table>
 <tr>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/compressor-test-rig"><img src="images/compressor-test-rig.jpg" alt="Desktop compressor test rig" width="100%"><br><b>Desktop compressor test rig</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/scramjet-ramjet-cfd"><img src="images/scramjet-ramjet-cfd.jpg" alt="Hydrogen scramjet and ramjet" width="100%"><br><b>Hydrogen scramjet and ramjet</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/cold-gas-thruster-testbed"><img src="images/cold-gas-thruster-testbed.jpg" alt="Cold-gas thruster testbed" width="100%"><br><b>Cold-gas thruster testbed</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/propulsion-calculators"><img src="images/propulsion-calculators.jpg" alt="Propulsion and stress calculators" width="100%"><br><b>Propulsion and stress calculators</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/compressor-test-rig"><img src="images/compressor-test-rig.jpg" alt="Desktop compressor test rig" width="100%"><br><b>Desktop compressor test rig</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/scramjet-ramjet-cfd"><img src="images/scramjet-ramjet-cfd.jpg" alt="Hydrogen scramjet and ramjet" width="100%"><br><b>Hydrogen scramjet and ramjet</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/cold-gas-thruster-testbed"><img src="images/cold-gas-thruster-testbed.jpg" alt="Cold-gas thruster testbed" width="100%"><br><b>Cold-gas thruster testbed</b></a></td>
 </tr>
 <tr>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/mach5-inlet"><img src="images/mach5-inlet.jpg" alt="Three-ramp inlet at Mach 5" width="100%"><br><b>Three-ramp inlet at Mach 5</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/s-duct-inlet"><img src="images/s-duct-inlet.jpg" alt="S-shaped inlet" width="100%"><br><b>S-shaped inlet</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/f1-front-wing"><img src="images/f1-front-wing.jpg" alt="Formula 1 front wing" width="100%"><br><b>Formula 1 front wing</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/f1-full-car"><img src="images/f1-full-car.jpg" alt="Complete Formula 1 car" width="100%"><br><b>Complete Formula 1 car</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/bell-nozzle"><img src="images/bell-nozzle.jpg" alt="Bell nozzle" width="100%"><br><b>Bell nozzle</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/propulsion-calculators"><img src="images/propulsion-calculators.jpg" alt="Propulsion and stress calculators" width="100%"><br><b>Propulsion and stress calculators</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/mach5-inlet"><img src="images/mach5-inlet.jpg" alt="Three-ramp inlet at Mach 5" width="100%"><br><b>Three-ramp inlet at Mach 5</b></a></td>
 </tr>
 <tr>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/airfoil-panel-method"><img src="images/airfoil-panel-method.jpg" alt="Airfoil panel method" width="100%"><br><b>Airfoil panel method</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/mach2-research-aircraft"><img src="images/mach2-research-aircraft.jpg" alt="SSU-1, a Mach 2 research aircraft" width="100%"><br><b>SSU-1, a Mach 2 research aircraft</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/Titan-GNC-TVC"><img src="images/Titan-GNC-TVC.jpg" alt="Landing on Titan" width="100%"><br><b>Landing on Titan</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/Mini-Rocket-TVC-Recovery"><img src="images/Mini-Rocket-TVC-Recovery.jpg" alt="Mini rocket" width="100%"><br><b>Mini rocket</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/s-duct-inlet"><img src="images/s-duct-inlet.jpg" alt="S-shaped inlet" width="100%"><br><b>S-shaped inlet</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/f1-front-wing"><img src="images/f1-front-wing.jpg" alt="Formula 1 front wing" width="100%"><br><b>Formula 1 front wing</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/f1-full-car"><img src="images/f1-full-car.jpg" alt="Complete Formula 1 car" width="100%"><br><b>Complete Formula 1 car</b></a></td>
 </tr>
 <tr>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/multirotor-flight-dynamics"><img src="images/multirotor-flight-dynamics.jpg" alt="Quadcopter and hexacopter" width="100%"><br><b>Quadcopter and hexacopter</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/fault-tolerant-attitude-control"><img src="images/fault-tolerant-attitude-control.jpg" alt="Fault-tolerant attitude control" width="100%"><br><b>Fault-tolerant attitude control</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/spacecraft-attitude-lab"><img src="images/spacecraft-attitude-lab.jpg" alt="Attitude lab" width="100%"><br><b>Attitude lab</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/aerotrim-pod"><img src="images/aerotrim-pod.jpg" alt="AeroTrim pod" width="100%"><br><b>AeroTrim pod</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/airfoil-panel-method"><img src="images/airfoil-panel-method.jpg" alt="Airfoil panel method" width="100%"><br><b>Airfoil panel method</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/mach2-research-aircraft"><img src="images/mach2-research-aircraft.jpg" alt="SSU-1, a Mach 2 research aircraft" width="100%"><br><b>SSU-1, a Mach 2 research aircraft</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/Titan-GNC-TVC"><img src="images/Titan-GNC-TVC.jpg" alt="Landing on Titan" width="100%"><br><b>Landing on Titan</b></a></td>
 </tr>
 <tr>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/cad-models"><img src="images/cad-models.jpg" alt="CAD models" width="100%"><br><b>CAD models</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/candle-flame-experiment"><img src="images/candle-flame-experiment.jpg" alt="Candle experiment" width="100%"><br><b>Candle experiment</b></a></td>
-<td width="25%" valign="top" align="center"><a href="https://github.com/sewonzion86/ml-signal-studies"><img src="images/ml-signal-studies.jpg" alt="When do signal detectors fail?" width="100%"><br><b>When do signal detectors fail?</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/Mini-Rocket-TVC-Recovery"><img src="images/Mini-Rocket-TVC-Recovery.jpg" alt="Mini rocket" width="100%"><br><b>Mini rocket</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/multirotor-flight-dynamics"><img src="images/multirotor-flight-dynamics.jpg" alt="Quadcopter and hexacopter" width="100%"><br><b>Quadcopter and hexacopter</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/fault-tolerant-attitude-control"><img src="images/fault-tolerant-attitude-control.jpg" alt="Fault-tolerant attitude control" width="100%"><br><b>Fault-tolerant attitude control</b></a></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/spacecraft-attitude-lab"><img src="images/spacecraft-attitude-lab.jpg" alt="Attitude lab" width="100%"><br><b>Attitude lab</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/aerotrim-pod"><img src="images/aerotrim-pod.jpg" alt="AeroTrim pod" width="100%"><br><b>AeroTrim pod</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/motorcycle-frame"><img src="images/motorcycle-frame.jpg" alt="Motorcycle frame" width="100%"><br><b>Motorcycle frame</b></a></td>
+</tr>
+<tr>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/cad-models"><img src="images/cad-models.jpg" alt="CAD models" width="100%"><br><b>CAD models</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/candle-flame-experiment"><img src="images/candle-flame-experiment.jpg" alt="Candle experiment" width="100%"><br><b>Candle experiment</b></a></td>
+<td width="33%" valign="top" align="center"><a href="https://github.com/sewonzion86/ml-signal-studies"><img src="images/ml-signal-studies.jpg" alt="When do signal detectors fail?" width="100%"><br><b>When do signal detectors fail?</b></a></td>
 </tr>
 </table>
 
@@ -43,6 +49,7 @@ If you only open one, open the [compressor test rig](https://github.com/sewonzio
 | [Desktop compressor test rig](https://github.com/sewonzion86/compressor-test-rig) | A 72 mm compressor with its own instruments, for about ₹10,600. Flow analysis showed that the first stator lost pressure, so I redesigned it before printing anything. | SolidWorks, OpenFOAM, CalculiX, Arduino |
 | [Hydrogen scramjet and ramjet](https://github.com/sewonzion86/scramjet-ramjet-cfd) | Complete engines at Mach 2, 4 and 5. The full-size scramjet burns 54% of its hydrogen. At a quarter of the size nothing burns. | OpenFOAM, Python |
 | [Cold-gas thruster testbed](https://github.com/sewonzion86/cold-gas-thruster-testbed) | A small thruster on a platform that floats on air. The calculations found three things to change before it is built. | CAD, magnetic field solver, Python |
+| [Bell nozzle](https://github.com/sewonzion86/bell-nozzle) | What a wall drawn by eye costs: 14% of the ideal thrust. A round throat and a better wall bring back most of it at the same length. | C, OpenFOAM, SolidWorks |
 | [Propulsion and stress calculators](https://github.com/sewonzion86/propulsion-calculators) | Thrust, blade stress, creep life and wall stress in one line each, tested against exact solutions. | Python |
 
 ## Aerodynamics
@@ -67,10 +74,11 @@ If you only open one, open the [compressor test rig](https://github.com/sewonzio
 | [Attitude lab](https://github.com/sewonzion86/spacecraft-attitude-lab) | Two controllers and a navigation filter, each checked against an exact solution. | Python |
 | [AeroTrim pod](https://github.com/sewonzion86/aerotrim-pod) | Small vanes that steer a satellite with the last traces of air. The physics corrected my first model by a factor of 13. | CAD, MATLAB, Python |
 
-## CAD, experiments and signals
+## Structures, CAD, experiments and signals
 
 | Project | What it shows | Made with |
 |---|---|---|
+| [Motorcycle frame](https://github.com/sewonzion86/motorcycle-frame) | A steel trellis frame with its own finite-element program, checked against CalculiX. The welds decide the load, not the tubes. | Python, CalculiX, SolidWorks |
 | [CAD models](https://github.com/sewonzion86/cad-models) | Pump, valves, quadcopter, gearbox, rocket engine, turbofan, hopper and radiator, with STEP files and 3D views. | Scripted CAD, CATIA, SolidWorks |
 | [Candle experiment](https://github.com/sewonzion86/candle-flame-experiment) | Does a candle flicker at a fixed rate? A small experiment with my own recordings, and an honest no. | Arduino, Python |
 | [When do signal detectors fail?](https://github.com/sewonzion86/ml-signal-studies) | Two studies of detectors that score well for the wrong reason. | Machine learning, Python |
